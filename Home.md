@@ -8,15 +8,19 @@ In this exercise, we will be playing around with githubs API to further understa
 
 ## Part 1:
 
-1. Retirieve all issues on that Repoistory. You should expect 0 issues.
+1. Retrieve all issues on that Repository. You should expect 0 issues.
     <details>
     <summary>Hint 1</summary>
-        [user/repo](https://docs.github.com/en/rest/reference/repos#list-repositories-for-the-authenticated-user)
+        
+    [Documentation](https://docs.github.com/en/rest/reference/repos#list-repositories-for-the-authenticated-user)
+    
     </details>
 
     <details>
-    <summary>Solutiontest</summary>
-        https://api.github.com/user/repos
+    <summary>Solution</summary>
+        
+     ```https://api.github.com/user/repos```
+
     </details>
     
 2.  Create a new Github Repository
@@ -85,15 +89,19 @@ In this exercise, we will be playing around with githubs API to further understa
     ```
 
     </details>  
-6. Delete the Repositoy
+6. Delete the Repository
     <details>
     <summary>Hint 1</summary>
-        https://docs.github.com/en/rest/reference/repos#delete-a-repository
+
+       [Documentation](https://docs.github.com/en/rest/reference/repos#delete-a-repository)
+
     </details>
 
     <details>
     <summary>Solution</summary>
-       https://api.github.com/repos/{github_handle}/{repository_name}
+
+       ```https://api.github.com/repos/{github_handle}/{repository_name}```
+
     </details> 
 
 ## Part 2:
