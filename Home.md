@@ -1,10 +1,10 @@
 # Exercise 1
 
-In this exercise, we are gonna have some fun with githubs API to get a deeper understanding of REST API's and JSON Rrequests/responses.
+In this exercise we are going to have some fun with githubs API and hopefully get a deeper understanding of REST API's and JSON requests/responses.
 
 ## Prerequisite
 1. Github account.
-2. CURL or an API client like Postman to make HTTP Requests. (Postman accounts can be created via Google account)
+2. cURL or an API client like Postman to make HTTP Requests. (Postman accounts can be created via Google account)
 
 ## Part 1:
 
@@ -19,7 +19,7 @@ In this exercise, we are gonna have some fun with githubs API to get a deeper un
     <details>
     <summary>Solution</summary>
         
-     ```https://api.github.com/user/repos```
+     ```GET https://api.github.com/user/repos```
 
     </details>
     
@@ -80,6 +80,7 @@ In this exercise, we are gonna have some fun with githubs API to get a deeper un
     <details><summary>Hint 2</summary>
         
      [Documnetation](https://docs.github.com/en/rest/reference/issues#update-an-issue)
+
     </details>
 
     <details><summary>Solution</summary>
@@ -92,18 +93,18 @@ In this exercise, we are gonna have some fun with githubs API to get a deeper un
     ```
 
     </details>  
-6. Clean up time. Delete your newly created repository.
-    <details>
-    <summary>Hint 1</summary>
 
-       [Documentation](https://docs.github.com/en/rest/reference/repos#delete-a-repository)
+6. Clean up time. Delete your newly created repository.
+    
+    <details><summary>Hint 1</summary>
+
+    [Documentation](https://docs.github.com/en/rest/reference/repos#delete-a-repository)
 
     </details>
 
-    <details>
-    <summary>Solution</summary>
+    <details><summary>Solution</summary>
 
-       ```https://api.github.com/repos/{github_handle}/{repository_name}```
+     ``` DELETE https://api.github.com/repos/{github_handle}/{repository_name}```
 
     </details> 
 
