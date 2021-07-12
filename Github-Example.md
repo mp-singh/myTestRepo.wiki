@@ -8,8 +8,6 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
 
 ## Part 1:
 
---- 
-
 1.  Create a new Github Repository
     <details>
     <summary>Hint 1</summary>
@@ -129,8 +127,6 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <br>
 
 ## Part 2:
-
----
 
 1. Create an issue on [myTestRepo](https://github.com/mp-singh/myTestRepo) repository.
     <details>
