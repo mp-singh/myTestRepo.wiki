@@ -1,10 +1,10 @@
 # Exercise 1
 
-In this exercise, we will be playing around with githubs API to further understand REST API's, JSON.
+In this exercise, we are gonna have some fun with githubs API to get a deeper understanding of REST API's and JSON Rrequests/responses.
 
 ## Prerequisite
-1. Github account
-2. Postman account (Can be created via Github or Google account)
+1. Github account.
+2. CURL or an API client like Postman to make HTTP Requests. (Postman accounts can be created via Google account)
 
 ## Part 1:
 
@@ -53,8 +53,9 @@ In this exercise, we will be playing around with githubs API to further understa
     <details>
     <summary>Solution</summary>
         This is the dropdown text
-    </details>  
-4. Once again, retrieve alll issues on the same repo.
+    </details>
+
+4. Once again, retrieve all issues on the same repository.
     <details>
     <summary>Hint 1</summary>
         This is the dropdown text
@@ -68,8 +69,9 @@ In this exercise, we will be playing around with githubs API to further understa
     <details>
     <summary>Solution</summary>
         This is the dropdown text
-    </details>  
-5. Close the issue.
+    </details>
+
+5. Lets go ahead and close the issue you just created.
     <details>
     <summary>Hint 1</summary>
         Try updating the issue.
@@ -90,7 +92,7 @@ In this exercise, we will be playing around with githubs API to further understa
     ```
 
     </details>  
-6. Delete the Repository
+6. Clean up time. Delete your newly created repository.
     <details>
     <summary>Hint 1</summary>
 
@@ -107,7 +109,7 @@ In this exercise, we will be playing around with githubs API to further understa
 
 ## Part 2:
 
-1. Create an issue on <strong>myTestRepo</strong> repo.
+1. Create an issue on [myTestRepo](https://github.com/mp-singh/myTestRepo) repository.
     <details>
     <summary>Hint 1</summary>
         This is the dropdown text
