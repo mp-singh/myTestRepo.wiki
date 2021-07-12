@@ -6,13 +6,7 @@ In this exercise, we will be playing around with githubs API to further understa
 1. Github account
 2. Postman account (Can be created via Github or Google account)
 
-## Exercise 1 Adding a comment
-
-<!-- ```
-https://api.github.com/zen
-``` -->
-
-### Part 1:
+## Part 1:
 
 1. Retirieve all issues on that Repoistory. You should expect 0 issues.
     <details>
@@ -21,7 +15,7 @@ https://api.github.com/zen
     </details>
 
     <details>
-    <summary>Solution</summary>
+    <summary>Solutiontest</summary>
         https://api.github.com/user/repos
     </details>
     
@@ -102,7 +96,7 @@ https://api.github.com/zen
        https://api.github.com/repos/{github_handle}/{repository_name}
     </details> 
 
-### Part 2:
+## Part 2:
 
 1. Create an issue on <strong>myTestRepo</strong> repo.
     <details>
