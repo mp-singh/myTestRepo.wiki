@@ -76,7 +76,8 @@ In this exercise, we will be playing around with githubs API to further understa
     </details>
 
     <details><summary>Hint 2</summary>
-        https://docs.github.com/en/rest/reference/issues#update-an-issue
+        
+     [Documnetation](https://docs.github.com/en/rest/reference/issues#update-an-issue)
     </details>
 
     <details><summary>Solution</summary>
@@ -84,8 +85,8 @@ In this exercise, we will be playing around with githubs API to further understa
     Send a **PATCH** to https://api.github.com//repos/{owner}/{repo}/issues/{issue_number}
     With the body:
        
-    ```json 
-        {"state": "closed"}
+    ```json
+    {"state": "closed"}
     ```
 
     </details>  
