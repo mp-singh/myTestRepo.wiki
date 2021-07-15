@@ -8,6 +8,8 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
 
 ## Part 1:
 
+--- 
+
 1.  Create a new Github Repository
     <details>
     <summary>Hint 1</summary>
@@ -28,6 +30,15 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
         "name": "TestRepo"
     }
     ```
+    or
+    ```
+    curl --location --request POST 'https://api.github.com/user/repos' \
+    --header 'Authorization: token <PERSNAL_TOKEN>' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+    "name": "TestRepo"
+    }'
+    ```
     </details>
     <br>
 
@@ -42,7 +53,12 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <details>
     <summary>Solution</summary>
         
-     ```GET https://api.github.com/user/repos```
+    ```GET https://api.github.com/user/repos```
+    or
+     ```
+     curl --location --request GET 'https://api.github.com/user/repos' \
+        --header 'Authorization: token <PERSONAL_TOKEN>'
+     ```
 
     </details>
     <br>
@@ -57,7 +73,7 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <details>
     <summary>Solution</summary>
         
-    ```POST https://api.githum.com/repos/{owner}/{repo}/issues```
+    ```POST https://api.github.com/repos/{owner}/{repo}/issues```
     With Sample body:
 
     ```json
@@ -65,6 +81,16 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
         "title": "This is my test issue",
         "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     }
+    ```
+    or
+    ```
+    curl --location --request POST 'https://api.github.com/repos/{owner}/{repo}/issues' \
+    --header 'Authorization: token <PERSONAL_TOKEN>' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+    "title": "This is my test issue",
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    }'
     ```
 
     </details>
@@ -83,6 +109,11 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <summary>Solution</summary>
         
      ```GET https://api.github.com/user/repos```
+    or
+     ```
+     curl --location --request GET 'https://api.github.com/user/repos' \
+        --header 'Authorization: token <PERSONAL_TOKEN>'
+     ```
 
     </details>
     <br>
@@ -107,7 +138,16 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     ```json
     {"state": "closed"}
     ```
-
+    or
+    ```
+    curl --location --request PATCH 'https://api.github.com//repos/{owner}/{repo}/issues/{issue_number} \
+    --header 'Authorization: token <PERSONAL_TOKEN>' \
+    --header 'Accept: application/vnd.github.squirrel-girl-preview+json' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+    "state": "closed"
+    }'
+    ```
     </details>
     <br>
 
@@ -122,11 +162,18 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <details><summary>Solution</summary>
 
      ``` DELETE https://api.github.com/repos/{github_handle}/{repository_name}```
+     or
+     ```
+    curl --location --request DELETE 'https://api.github.com/repos/{github_handle}/{repository_name}' \
+    --header 'Authorization: token <PERSONAL_TOKEN>'
+    ```
 
     </details> 
     <br>
 
 ## Part 2:
+
+---
 
 1. Create an issue on [myTestRepo](https://github.com/mp-singh/myTestRepo) repository.
     <details>
@@ -139,7 +186,7 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <details>
     <summary>Solution</summary>
         
-    ```POST https://api.githum.com/repos/{owner}/{repo}/issues```
+    ```POST https://api.github.com/repos/mp-singh/myTestRepo/issues```
     With Sample body:
 
     ```json
@@ -147,6 +194,16 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
         "title": "This is my test issue",
         "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     }
+    ```
+    or
+    ```
+    curl --location --request POST 'https://api.github.com/repos/mp-singh/myTestRepo/issues' \
+    --header 'Authorization: token <PERSONAL_TOKEN>' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+    "title": "This is my test issue",
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    }'
     ```
 
     </details>
@@ -162,29 +219,66 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
     <details>
     <summary>Hint 2</summary>
         
-    Make sure to add the correct header:
+    Make sure to add the header:
 
     ```Accept application/vnd.github.squirrel-girl-preview+json```
     </details>
 
     <details>
     <summary>Solution</summary>
-        This is the dropdown text
+    
+    ```POST https://api.github.com/repos/mp-singh/myTestRepo/issues/1/reactions```
+
+    With example body:
+
+    ```json
+    {
+        "content": "heart"
+    }
+    ```
+    or
+    ```
+    curl --location --request POST 'https://api.github.com/repos/mp-singh/myTestRepo/issues/1/reactions' \
+    --header 'Authorization: token <PERSONAL_TOKEN>' \
+    --header 'Accept: application/vnd.github.squirrel-girl-preview+json' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+    "content": "heart"
+    }'
+    ```
     </details>
     <br>
 3. Create a comment on that issue.
     <details>
     <summary>Hint 1</summary>
-        This is the dropdown text
-    </details>
 
-    <details>
-    <summary>Hint 2</summary>
-        This is the dropdown text
+    [Link to relevant documentation](https://docs.github.com/en/rest/reference/issues#create-an-issue-comment)
+
     </details>
 
     <details>
     <summary>Solution</summary>
-        This is the dropdown text
+
+    ```POST https://api.github.com/repos/mp-singh/myTestRepo/issues/1/comments```
+
+    With example body:
+
+    ```json
+    {
+        "body": "I'm an awesome comment boi!"
+    }
+    ```
+    or
+    ```
+    curl --location --request POST 'https://api.github.com/repos/mp-singh/MyTestRepo/issues/1/comments' \
+    --header 'Authorization: token <PERSONAL_TOKEN>' \
+    --header 'Accept: application/vnd.github.squirrel-girl-preview+json' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+    "body": "I'\''m an awesome comment boi!"
+    }'
+    ```
     </details>
     <br>
+
+Have fun and playaround with the API to your hearts contents!
