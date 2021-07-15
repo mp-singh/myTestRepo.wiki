@@ -8,7 +8,7 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
 
 ## Part 1:
 
---- 
+Please complete the following using Githubs REST API.
 
 1.  Create a new Github Repository
     <details>
@@ -173,7 +173,7 @@ In this exercise we are going to have some fun with githubs API and hopefully ge
 
 ## Part 2:
 
----
+Please complete the following using Githubs REST API.
 
 1. Create an issue on [myTestRepo](https://github.com/mp-singh/myTestRepo) repository.
     <details>
